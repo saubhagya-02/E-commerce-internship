@@ -1,3 +1,7 @@
 node_modules
 dist
+<<<<<<< HEAD
 .git
+=======
+.git
+>>>>>>> a155ad2997b4d8419f3cc2a90dab64bbaa7032dd

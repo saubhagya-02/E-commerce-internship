@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 __pycache__/
 *.pyc
@@ -20,3 +21,12 @@ Thumbs.db
 
 # Logs
 *.log
+=======
+.env
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+>>>>>>> a155ad2997b4d8419f3cc2a90dab64bbaa7032dd

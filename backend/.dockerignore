@@ -1,4 +1,11 @@
 __pycache__
 *.pyc
+<<<<<<< HEAD
 .env
 .git
+=======
+.venv
+venv
+.git
+.env
+>>>>>>> a155ad2997b4d8419f3cc2a90dab64bbaa7032dd
